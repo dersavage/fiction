@@ -28,7 +28,7 @@ Trollope's art is so good that he succeeds in making the reader sympathize (late
 
 Sir Raffle Buffle is another interesting study. He conforms to the Officious Man (the busybody who gets involved in everything). He is also a touch of the Arrogant Man, which shows when he lords it over Johnny Eames at the office.
 
-Now that I think of it, I think Theophrastus's characters are not fixed archetypes, but merely suggestions for more possibilities, both in the sense that there are more unique characters out there, than he had listed, but also those who are a mix of several and thus, would probably not fit a specific type perfectly, but be amenable to a % listing. Raffle buffle, for instance, is 30% Arrogant, 30% Officious, but he is also 40% something else that does not exist in Theophrastus's catalogue.
+Now that I think of it, I think Theophrastus's characters are not fixed archetypes, but merely suggestions for more possibilities, both in the sense that there are more unique characters out there, than he had listed, but also those who are a mix of several and thus, would probably not fit a specific type perfectly, but be amenable to a % listing. Raffle Buffle, for instance, is 30% arrogant, 30% officious, but he is also 40% something else that does not exist in Theophrastus's catalogue.
 
 In fact, Trollope may have had a typeless type in mind with Baffle (the name is also intentional, as he is a baffling one); it is hard to know exactly what possible type his 40% may represent, so confusing, contradictory, and somewhat arbitrary his core traits are drawn by Trollope.
 
